@@ -1,8 +1,8 @@
 name: deploy
 
+# Lancement manuel uniquement (onglet Actions → deploy → Run workflow).
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   deploy:
